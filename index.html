@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urban Company • Insight Studio</title>
+<meta name="description" content="Urban Company independent research prototype—evidence-grounded conversational discovery of 90-day repeat service behavior.">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<div class="layout">
+ <aside class="sidebar" id="sidebar">
+  <div class="brand"><div class="uc-mark">UC</div><div class="brand-name">Urban<br>Company</div><button class="icon-button sidebar-collapse" id="collapse" title="Close sidebar" aria-label="Close sidebar">☰</button></div>
+  <nav class="nav" aria-label="Main navigation">
+   <button class="nav-button active" data-view="home"><span class="nav-icon">▣</span><span>New chat</span></button>
+   <button class="nav-button" data-view="discover"><span class="nav-icon">◈</span><span>Discover</span></button>
+   <button class="nav-button" data-view="insights"><span class="nav-icon">▥</span><span>Dashboard & charts</span></button>
+   <button class="nav-button" data-view="datasets"><span class="nav-icon">▤</span><span>Evidence library</span></button>
+   <button class="nav-button" data-view="quality"><span class="nav-icon">◉</span><span>Evidence quality & bias</span></button>
+   <button class="nav-button" data-view="methods"><span class="nav-icon">◇</span><span>Methods & evaluation</span></button>
+  </nav>
+  <div class="side-split"></div>
+  <div class="side-title"><span>Conversations</span><button class="icon-button small" id="new-session" title="New conversation">＋</button></div>
+  <div id="sessions" class="session-list"></div>
+  <div class="sidebar-footer"><div class="user-badge">UC</div><div><b>Research workspace</b><small>Independent PM prototype</small></div><button id="import-conv" class="mini-tool" title="Import saved conversations">↥</button></div>
+ </aside>
+ <div class="main-wrap">
+  <header class="topbar"><button class="icon-button mobile-toggle" id="mobile-toggle" aria-label="Open menu">☰</button><div class="topbar-title"><span class="small-brand">UC</span> Insight Studio <span class="topbar-label">· Discovery Engine</span></div><div class="top-actions"><button class="top-button" id="share-btn">⇧ <span>Share</span></button><button class="top-button dark" id="export-btn">⇩ <span>Export</span></button><button class="icon-button" id="help-btn" title="How to use">?</button></div></header>
+  <main id="view" class="view" aria-live="polite"><div class="loading-view"><div class="loading-pulse"></div><p>Loading research workspace…</p></div></main>
+ </div>
+</div>
+<div id="modal-root"></div>
+<input type="file" id="import-file" accept="application/json" hidden>
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>

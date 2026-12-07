@@ -1,0 +1,255 @@
+{
+  "sources": {
+    "Google Play": {
+      "n": 2263,
+      "themes": {
+        "Support & resolution": 1108,
+        "Booking reliability": 845,
+        "Price & scope transparency": 480,
+        "Service quality & trust": 610,
+        "Return intention & habit": 111,
+        "Alternative provider choice": 81,
+        "App discovery & booking flow": 26,
+        "Need awareness & cross-category": 12,
+        "No recurring need": 8
+      },
+      "theme_pct_of_source": {
+        "Support & resolution": 48.96,
+        "Booking reliability": 37.34,
+        "Price & scope transparency": 21.21,
+        "Service quality & trust": 26.96,
+        "Return intention & habit": 4.9,
+        "Alternative provider choice": 3.58,
+        "App discovery & booking flow": 1.15,
+        "Need awareness & cross-category": 0.53,
+        "No recurring need": 0.35
+      }
+    },
+    "Trustpilot": {
+      "n": 67,
+      "themes": {
+        "Support & resolution": 24,
+        "Booking reliability": 22,
+        "Price & scope transparency": 14,
+        "Service quality & trust": 19,
+        "Return intention & habit": 4,
+        "Alternative provider choice": 4,
+        "App discovery & booking flow": 0,
+        "Need awareness & cross-category": 0,
+        "No recurring need": 1
+      },
+      "theme_pct_of_source": {
+        "Support & resolution": 35.82,
+        "Booking reliability": 32.84,
+        "Price & scope transparency": 20.9,
+        "Service quality & trust": 28.36,
+        "Return intention & habit": 5.97,
+        "Alternative provider choice": 5.97,
+        "App discovery & booking flow": 0.0,
+        "Need awareness & cross-category": 0.0,
+        "No recurring need": 1.49
+      }
+    },
+    "Reddit": {
+      "n": 227,
+      "themes": {
+        "Support & resolution": 31,
+        "Booking reliability": 14,
+        "Price & scope transparency": 41,
+        "Service quality & trust": 33,
+        "Return intention & habit": 8,
+        "Alternative provider choice": 9,
+        "App discovery & booking flow": 0,
+        "Need awareness & cross-category": 2,
+        "No recurring need": 0
+      },
+      "theme_pct_of_source": {
+        "Support & resolution": 13.66,
+        "Booking reliability": 6.17,
+        "Price & scope transparency": 18.06,
+        "Service quality & trust": 14.54,
+        "Return intention & habit": 3.52,
+        "Alternative provider choice": 3.96,
+        "App discovery & booking flow": 0.0,
+        "Need awareness & cross-category": 0.88,
+        "No recurring need": 0.0
+      }
+    }
+  },
+  "leave_source_out_rankings": [
+    {
+      "excluded": "Google Play",
+      "remaining_n": 294,
+      "top_five": [
+        {
+          "label": "Support & resolution",
+          "count": 55
+        },
+        {
+          "label": "Price & scope transparency",
+          "count": 55
+        },
+        {
+          "label": "Service quality & trust",
+          "count": 52
+        },
+        {
+          "label": "Booking reliability",
+          "count": 36
+        },
+        {
+          "label": "Alternative provider choice",
+          "count": 13
+        }
+      ]
+    },
+    {
+      "excluded": "Trustpilot",
+      "remaining_n": 2490,
+      "top_five": [
+        {
+          "label": "Support & resolution",
+          "count": 1139
+        },
+        {
+          "label": "Booking reliability",
+          "count": 859
+        },
+        {
+          "label": "Service quality & trust",
+          "count": 643
+        },
+        {
+          "label": "Price & scope transparency",
+          "count": 521
+        },
+        {
+          "label": "Return intention & habit",
+          "count": 119
+        }
+      ]
+    },
+    {
+      "excluded": "Reddit",
+      "remaining_n": 2330,
+      "top_five": [
+        {
+          "label": "Support & resolution",
+          "count": 1132
+        },
+        {
+          "label": "Booking reliability",
+          "count": 867
+        },
+        {
+          "label": "Service quality & trust",
+          "count": 629
+        },
+        {
+          "label": "Price & scope transparency",
+          "count": 494
+        },
+        {
+          "label": "Return intention & habit",
+          "count": 115
+        }
+      ]
+    }
+  ],
+  "by_source_top_five": [
+    {
+      "source": "Google Play",
+      "n": 2263,
+      "top_five": [
+        {
+          "label": "Support & resolution",
+          "count": 1108,
+          "share_pct": 48.96
+        },
+        {
+          "label": "Booking reliability",
+          "count": 845,
+          "share_pct": 37.34
+        },
+        {
+          "label": "Service quality & trust",
+          "count": 610,
+          "share_pct": 26.96
+        },
+        {
+          "label": "Price & scope transparency",
+          "count": 480,
+          "share_pct": 21.21
+        },
+        {
+          "label": "Return intention & habit",
+          "count": 111,
+          "share_pct": 4.9
+        }
+      ]
+    },
+    {
+      "source": "Trustpilot",
+      "n": 67,
+      "top_five": [
+        {
+          "label": "Support & resolution",
+          "count": 24,
+          "share_pct": 35.82
+        },
+        {
+          "label": "Booking reliability",
+          "count": 22,
+          "share_pct": 32.84
+        },
+        {
+          "label": "Service quality & trust",
+          "count": 19,
+          "share_pct": 28.36
+        },
+        {
+          "label": "Price & scope transparency",
+          "count": 14,
+          "share_pct": 20.9
+        },
+        {
+          "label": "Return intention & habit",
+          "count": 4,
+          "share_pct": 5.97
+        }
+      ]
+    },
+    {
+      "source": "Reddit",
+      "n": 227,
+      "top_five": [
+        {
+          "label": "Price & scope transparency",
+          "count": 41,
+          "share_pct": 18.06
+        },
+        {
+          "label": "Service quality & trust",
+          "count": 33,
+          "share_pct": 14.54
+        },
+        {
+          "label": "Support & resolution",
+          "count": 31,
+          "share_pct": 13.66
+        },
+        {
+          "label": "Booking reliability",
+          "count": 14,
+          "share_pct": 6.17
+        },
+        {
+          "label": "Alternative provider choice",
+          "count": 9,
+          "share_pct": 3.96
+        }
+      ]
+    }
+  ],
+  "caveat": "No population weights exist; source sensitivity is descriptive, not statistical debiasing."
+}

@@ -1,0 +1,46 @@
+{
+  "dataset_name": "User-uploaded Urban_Company_Feedback.xlsx / previously extracted feedback_records.csv",
+  "total_raw": 3445,
+  "total_enriched": 3445,
+  "frozen_snapshot_model": "Original engine labels; no new automated labels promoted to ground truth",
+  "sources": {
+    "Google Play": 2940,
+    "Trustpilot": 87,
+    "Reddit": 418
+  },
+  "core_candidate_by_source": {
+    "Google Play": 2263,
+    "Trustpilot": 67,
+    "Reddit": 227
+  },
+  "scope": {
+    "Potential core-service context": 2557,
+    "Excluded or non-core context": 423,
+    "Review relevance uncertain": 346,
+    "Mixed / verify core-service anchor": 36,
+    "Low-information / irrelevant": 83
+  },
+  "core_candidates": 2557,
+  "exact_normalized_duplicate_excess": 1,
+  "direct_review_urls_present": 0,
+  "direct_review_urls_missing": 3445,
+  "valid_iso_date": 2940,
+  "date_missing_or_unparseable": 505,
+  "core_missing_service_category": 1485,
+  "core_missing_city": 2421,
+  "core_repeat_status_not_stated": 2408,
+  "core_unknown_verified_90_day_outcome": 2557,
+  "known_90_day_customer_cohort_size": 0,
+  "evidence_quality_notes": [
+    "Internal record IDs and original spreadsheet row numbers permit local cross-checking but are NOT public permalinks.",
+    "Source selection is complaint-skewed, so not population representative.",
+    "Missing city/category cannot be filled by inference.",
+    "Silent non-returners are absent from public reviews.",
+    "Multiple labels can be assigned to one record."
+  ],
+  "integrity": {
+    "missing_source_ids": [],
+    "text_mismatch_ids": [],
+    "note": "Text integrity compares normalized original export to enriched frozen snapshot; this is NOT a human label evaluation."
+  }
+}
