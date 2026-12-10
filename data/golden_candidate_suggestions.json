@@ -1,0 +1,148 @@
+{
+  "status": "AI-prepared annotations only; not independently human-validated",
+  "description": "Diagnostic comparison of frozen engine predictions with AI-prepared proposed annotations. These are not human-labelled answers, and this count is not model accuracy.",
+  "matches": 8,
+  "sample_size": 20,
+  "items": [
+    {
+      "id": "GP-01260",
+      "ai_prepared_suggested_label": "Alternative provider choice",
+      "ai_prepared_reason": "The reviewer explicitly used a local technician after receiving the Urban Company estimate. This is an observed alternative-provider action, not merely an intention.",
+      "source": "Google Play",
+      "confidence_assessment": "High"
+    },
+    {
+      "id": "GP-01555",
+      "ai_prepared_suggested_label": "Booking reliability",
+      "ai_prepared_reason": "The central complaint is last-minute cancellation by the platform and perceived asymmetric cancellation treatment. This is booking execution and reliability friction.",
+      "source": "Google Play",
+      "confidence_assessment": "High"
+    },
+    {
+      "id": "GP-01232",
+      "ai_prepared_suggested_label": "Alternative provider choice",
+      "ai_prepared_reason": "The reviewer explicitly says they would pay a Kent-authorised representative next time. This is a stated preference for an alternative provider; the future booking is not verified.",
+      "source": "Google Play",
+      "confidence_assessment": "High"
+    },
+    {
+      "id": "GP-01668",
+      "ai_prepared_suggested_label": "App discovery & booking flow",
+      "ai_prepared_reason": "The reviewer says service coverage is limited in their location and they might consider the service once coverage expands. This is geographic service discoverability/coverage friction rather than professional capacity after selection.",
+      "source": "Google Play",
+      "confidence_assessment": "Medium"
+    },
+    {
+      "id": "GP-01583",
+      "ai_prepared_suggested_label": "Service quality & trust",
+      "ai_prepared_reason": "The central problem is an allegedly incorrect microwave diagnosis and an unresolved technical issue. The amount and refund are mentioned, but the primary failure described is technical outcome/competence.",
+      "source": "Google Play",
+      "confidence_assessment": "Medium"
+    },
+    {
+      "id": "GP-01644",
+      "ai_prepared_suggested_label": "Service quality & trust",
+      "ai_prepared_reason": "The text describes abusive provider behaviour, poor cleaning and inadequate training. These are direct service-quality and trust concerns; the opening customer-service criticism is secondary.",
+      "source": "Google Play",
+      "confidence_assessment": "Medium"
+    },
+    {
+      "id": "GP-02092",
+      "ai_prepared_suggested_label": "Booking reliability",
+      "ai_prepared_reason": "The reviewer selected a service but was then told no professionals were available in the area. The core failure is fulfilment capacity after selection, not discovery of a new household need.",
+      "source": "Google Play",
+      "confidence_assessment": "High"
+    },
+    {
+      "id": "GP-01809",
+      "ai_prepared_suggested_label": "Service quality & trust",
+      "ai_prepared_reason": "The reviewer reports that expected deep-cleaning work was not completed even after a return visit. The dominant outcome is incomplete delivery; scope/price expectation is a secondary issue.",
+      "source": "Google Play",
+      "confidence_assessment": "Medium"
+    },
+    {
+      "id": "RD-0316",
+      "ai_prepared_suggested_label": "Unclassified / insufficient evidence",
+      "ai_prepared_reason": "The comment debates whether Urban Company is a technology company and does not describe the author's own service experience, next need or repeat decision.",
+      "source": "Reddit",
+      "confidence_assessment": "High"
+    },
+    {
+      "id": "RD-0214",
+      "ai_prepared_suggested_label": "Price & scope transparency",
+      "ai_prepared_reason": "The comment asks whether a ₹250 service charge can be recovered and alleges an attempt to extract money. Its primary focus is the charge/refund amount; parent-thread context is needed for fuller interpretation.",
+      "source": "Reddit",
+      "confidence_assessment": "Medium"
+    },
+    {
+      "id": "RD-0299",
+      "ai_prepared_suggested_label": "Return intention & habit",
+      "ai_prepared_reason": "The author says they have booked many services through Urban Company and that most experiences were good. The strongest growth-relevant signal is repeated use, with one negative exception.",
+      "source": "Reddit",
+      "confidence_assessment": "High"
+    },
+    {
+      "id": "RD-0289",
+      "ai_prepared_suggested_label": "Return intention & habit",
+      "ai_prepared_reason": "The author says they regularly use Urban Company and reports consistently positive experiences. This is explicit repeat-use behaviour, not a measured 90-day outcome.",
+      "source": "Reddit",
+      "confidence_assessment": "High"
+    },
+    {
+      "id": "TP-0078",
+      "ai_prepared_suggested_label": "Alternative provider choice",
+      "ai_prepared_reason": "The reviewer says they stopped using Urban Company for electronics repair after comparing its recommendations with local repair outcomes, while continuing to use it for bathroom cleaning. This is category-specific switching/alternative use.",
+      "source": "Trustpilot",
+      "confidence_assessment": "High"
+    },
+    {
+      "id": "TP-0047",
+      "ai_prepared_suggested_label": "Service quality & trust",
+      "ai_prepared_reason": "The visible preview alleges that an AC-cleaning visit was followed by multiple units not working and also raises worker-safety concerns. The primary visible theme is service outcome and safety trust.",
+      "source": "Trustpilot",
+      "confidence_assessment": "Medium"
+    },
+    {
+      "id": "TP-0031",
+      "ai_prepared_suggested_label": "Price & scope transparency",
+      "ai_prepared_reason": "The visible text centres on a large charge and a separate direct payment request by the worker. This is a charge-transparency and scope concern.",
+      "source": "Trustpilot",
+      "confidence_assessment": "High"
+    },
+    {
+      "id": "TP-0034",
+      "ai_prepared_suggested_label": "Support & resolution",
+      "ai_prepared_reason": "The reviewer explicitly says there was no effective way to complain and criticises the support bot. This is a direct support-access and resolution-channel concern.",
+      "source": "Trustpilot",
+      "confidence_assessment": "High"
+    },
+    {
+      "id": "GP-01643",
+      "ai_prepared_suggested_label": "Out of scope",
+      "ai_prepared_reason": "The review explicitly concerns InstaHelp, which the assignment excludes from the eligible core-category anchor cohort. Keep it out of core-service opportunity evidence.",
+      "source": "Google Play",
+      "confidence_assessment": "High"
+    },
+    {
+      "id": "GP-00866",
+      "ai_prepared_suggested_label": "Out of scope",
+      "ai_prepared_reason": "The review explicitly concerns InstaHelp. Although the reviewer mentions intention to switch to other providers, it must be excluded from core-category retention conclusions.",
+      "source": "Google Play",
+      "confidence_assessment": "High"
+    },
+    {
+      "id": "RD-0368",
+      "ai_prepared_suggested_label": "Unclassified / insufficient evidence",
+      "ai_prepared_reason": "This is a short recommendation to another commenter to file a Consumer Court complaint. It does not establish the author's own service experience or resolution outcome.",
+      "source": "Reddit",
+      "confidence_assessment": "High"
+    },
+    {
+      "id": "RD-0182",
+      "ai_prepared_suggested_label": "Unclassified / insufficient evidence",
+      "ai_prepared_reason": "The fragment only mentions a tweet and hashtag. It contains no substantive service experience, next need or repeat decision.",
+      "source": "Reddit",
+      "confidence_assessment": "High"
+    }
+  ]
+}
